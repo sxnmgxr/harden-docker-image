@@ -1,0 +1,61 @@
+# File Upload API Test
+# Use this file with REST Client extension in VS Code
+
+### Upload Single File
+POST http://localhost:4000/file/single
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjE1MDJjODAxLTBkZWMtNGFkYy1hYjA2LTZkNWJiNGEzMGZmNiIsImlhdCI6MTc2NDgyOTU2OCwiZXhwIjoxNzY0OTE1OTY4fQ.mu4xgTK5GV6RlU5F6_ip3JlwFpCfMnKN99vWnvD_C3M
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="document"; filename="test.jpg"
+Content-Type: image/jpeg
+
+< ./test-image.jpg
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+
+###
+
+### Upload Multiple Files
+POST http://localhost:4000/file/multiple
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjE1MDJjODAxLTBkZWMtNGFkYy1hYjA2LTZkNWJiNGEzMGZmNiIsImlhdCI6MTc2NDgyOTU2OCwiZXhwIjoxNzY0OTE1OTY4fQ.mu4xgTK5GV6RlU5F6_ip3JlwFpCfMnKN99vWnvD_C3M
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="document"; filename="test1.jpg"
+Content-Type: image/jpeg
+
+< ./test-image1.jpg
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="document"; filename="test2.jpg"
+Content-Type: image/jpeg
+
+< ./test-image2.jpg
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+
+###
+
+### Upload Package Tour Images
+POST http://localhost:4000/package-tour/upload-images
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjE1MDJjODAxLTBkZWMtNGFkYy1hYjA2LTZkNWJiNGEzMGZmNiIsImlhdCI6MTc2NDgyOTU2OCwiZXhwIjoxNzY0OTE1OTY4fQ.mu4xgTK5GV6RlU5F6_ip3JlwFpCfMnKN99vWnvD_C3M
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="images"; filename="package1.jpg"
+Content-Type: image/jpeg
+
+< ./package-tour-image.jpg
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
+
+###
+
+### Upload Blog Images (if endpoint exists)
+POST http://localhost:4000/blog/upload-images
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjE1MDJjODAxLTBkZWMtNGFkYy1hYjA2LTZkNWJiNGEzMGZmNiIsImlhdCI6MTc2NDgyOTU2OCwiZXhwIjoxNzY0OTE1OTY4fQ.mu4xgTK5GV6RlU5F6_ip3JlwFpCfMnKN99vWnvD_C3M
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="images"; filename="blog-cover.jpg"
+Content-Type: image/jpeg
+
+< ./blog-image.jpg
+------WebKitFormBoundary7MA4YWxkTrZu0gW--

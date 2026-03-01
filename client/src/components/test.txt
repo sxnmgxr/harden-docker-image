@@ -1,0 +1,18 @@
+tous = ()=>{
+    try{
+        const {title, descriptoion} = req.body;
+        const packages = await Packages.find()
+
+        const response = {
+            title:title,
+            descriptoion:descriptoion;
+            packages:packages
+        }
+    }
+}
+
+
+getTours = ()=>{
+    cosnt res = await Tours.find()
+}
+
